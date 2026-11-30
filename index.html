@@ -250,9 +250,8 @@ body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacS
 .panel.intro p:last-child{margin-bottom:0}
 /* step 1 title (his point 1, 26 November): large, centred, above the text */
 .panel.intro h1{font-size:44px;line-height:1.15;font-weight:700;letter-spacing:-.015em;text-align:center;margin:0 0 .55em}
-/* "dueling certitudes", both times: bold on a light tint of the accent colour */
-.panel.intro mark{font-weight:700;color:inherit;background:color-mix(in srgb, var(--accent) 16%, transparent);border-radius:3px;padding:0 .12em;
-  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* "dueling certitudes": bold the first time only, no tint (his word, 29 November) */
+.panel.intro strong{font-weight:700}
 /* step 9: the turn from one debate to a whole field, one large tile in the centre, text only (his point 4, 26 November) */
 .stage[data-step="9"] .text{max-width:44rem}
 .panel.tile{padding:44px 48px;text-align:center}   /* no box around it (his word, 26 November) */
@@ -330,7 +329,7 @@ body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacS
     <section class="panel intro" data-step="1">
       <h1>AI and the Economy</h1>
       <!-- the first paragraph of the two-pager, word for word (his point 1, 26 November) -->
-      <p>Key policy debates are often based on "alternative facts": wildly different numbers for the same costs and benefits. Each side of the debate arrives at the table with its own estimate, and the public has no easy way to understand why the estimates differ or which estimate might be the most reasonable. Long before this issue dominated our current political environment, this problem was termed "<mark>dueling certitudes</mark>" (Manski 2011). <mark>Dueling certitudes</mark> feed alternative facts and political polarization. They also hide where policy makers truly disagree. Only with a common set of facts can we learn how their valuations differ. With dueling numbers, a dispute over values looks like a dispute over facts, and neither can be settled.</p>
+      <p>Key policy debates are often based on "alternative facts": wildly different numbers for the same costs and benefits. Each side of the debate arrives at the table with its own estimate, and the public has no easy way to understand why the estimates differ or which estimate might be the most reasonable. Long before this issue dominated our current political environment, this problem was termed "<strong>dueling certitudes</strong>" (Manski 2011). Dueling certitudes feed alternative facts and political polarization. They also hide where policy makers truly disagree. Only with a common set of facts can we learn how their valuations differ. With dueling numbers, a dispute over values looks like a dispute over facts, and neither can be settled.</p>
       <p>To illustrate, let's look at a specific and recent policy debate.</p>
     </section>
 
